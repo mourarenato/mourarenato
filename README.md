@@ -12,13 +12,11 @@
 
  🔭 I’m currently focused on **AI Engineering: LLM applications, RAG pipelines and AI agents**
 
- 🌱 I’m currently learning **fine-tuning (LoRA / QLoRA / PEFT) and local models with Ollama**
+ 🌱 I'm currently building practical AI Engineering projects, developing LLM-powered applications with **RAG pipelines, AI agents, model fine-tuning, and local LLM deployments**
 
  💼 **6 years** building backend systems, microservices and payment integrations at **Doctoralia**, **Logcomex** and **PagSeguro International**
 
  💬 Ask me about **PHP, Laravel, Node.js, NestJS, TypeScript, React, Vue.js... or anything [here](https://github.com/mourarenato/mourarenato/issues)**
-
- ⚡ Fun fact **Ada Lovelace, the world's first programmer, was a woman**
 
  </div>
 
@@ -66,10 +64,6 @@
 <hr/>
 
 <h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align="center">
-<img  src="https://raw.githubusercontent.com/mourarenato/mourarenato/output/github-contribution-grid-snake.svg" alt="contribution graph" />
-</div>
 <br>
 <div align=center>
   <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=mourarenato&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
